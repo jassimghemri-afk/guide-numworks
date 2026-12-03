@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Débuter en Python sur NumWorks : Scripts et Astuces Lycée</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        nav { background: #222; padding: 12px; border-radius: 8px; margin-bottom: 20px; text-align: center; }
+        nav a { color: #fff; text-decoration: none; margin: 0 12px; font-weight: bold; }
+        nav a:hover { color: #ffb500; }
+        header { background: #ffb500; color: #000; padding: 20px; border-radius: 8px; text-align: center; }
+        h1 { margin: 0; font-size: 1.8em; }
+        .card { border: 1px solid #ddd; padding: 20px; margin: 20px 0; border-radius: 8px; background: #fafafa; }
+        pre { background: #222; color: #f8f8f2; padding: 15px; border-radius: 6px; overflow-x: auto; font-size: 0.95em; }
+        .btn { display: inline-block; background: #000; color: #fff; padding: 10px 20px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+        .btn:hover { background: #333; }
+        footer { font-size: 0.85em; color: #666; text-align: center; margin-top: 40px; border-top: 1px solid #eee; padding-top: 20px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="comparatif-ti-83.html">NumWorks vs TI-83</a>
+    <a href="accessoires.html">Accessoires</a>
+    <a href="astuces-python.html">Astuces Python</a>
+</nav>
+
+<header>
+    <h1>Débuter en Python sur NumWorks</h1>
+    <p>Les bases et premiers scripts utiles pour les cours de Maths et SNT</p>
+</header>
+
+<div class="card">
+    <h2>1. Pourquoi Python est plus simple sur NumWorks ?</h2>
+    <p>L'application Python est intégrée dès l'écran d'accueil. La touche <strong>boîte à outils</strong> (symbole avec des outils) permet d'insérer directement les boucles <code>for</code>, <code>while</code> et les conditions <code>if</code> sans avoir à taper chaque lettre sur le clavier.</p>
+</div>
+
+<div class="card">
+    <h2>2. Exemple de script : Calculer le discriminant (Second degré)</h2>
+    <p>Voici un petit programme classique de Première pour résoudre une équation du type <em>ax² + bx + c = 0</em> :</p>
+<pre>from math import sqrt
+
+def delta(a, b, c):
+    d = b**2 - 4*a*c
+    print("Delta =", d)
+    if d > 0:
+        x1 = (-b - sqrt(d)) / (2*a)
+        x2 = (-b + sqrt(d)) / (2*a)
+        print("Deux solutions :", x1, "et", x2)
+    elif d == 0:
+        print("Une solution :", -b / (2*a))
+    else:
+        print("Pas de solution réelle")</pre>
+</div>
+
+<div class="card">
+    <h2>3. Transférer des scripts depuis un ordinateur</h2>
+    <p>Il suffit de brancher la calculatrice avec son câble USB-C sur un ordinateur et d'aller sur le site officiel <strong>my.numworks.com</strong> depuis Chrome pour envoyer ou sauvegarder ses scripts gratuitement.</p>
+    <a href="accessoires.html" class="btn">Voir les câbles USB-C et accessoires</a>
+</div>
+
+<footer>
+    <p><strong>Mentions légales :</strong> Ce site est un guide indépendant et n'est pas affilié à la société NumWorks SAS.<br>
+    En tant que Partenaire Amazon, ce site réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+</footer>
+
+</body>
+</html>
